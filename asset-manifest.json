@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/static/css/main.f1ec60de.css",
+    "main.js": "/static/js/main.3b951785.js",
+    "static/js/453.101b03bb.chunk.js": "/static/js/453.101b03bb.chunk.js",
+    "static/media/Oswald-SemiBold.ttf": "/static/media/Oswald-SemiBold.c136d41d239de4903594.ttf",
+    "static/media/Oswald-Bold.ttf": "/static/media/Oswald-Bold.35f5cd6d606607dd9214.ttf",
+    "static/media/Oswald-Medium.ttf": "/static/media/Oswald-Medium.8eb8567dd9afeda038d7.ttf",
+    "static/media/Oswald-Light.ttf": "/static/media/Oswald-Light.115d7e578f716021d698.ttf",
+    "static/media/Oswald-Regular.ttf": "/static/media/Oswald-Regular.2382cc8b7db04633e754.ttf",
+    "static/media/Oswald-ExtraLight.ttf": "/static/media/Oswald-ExtraLight.89d5d7efc844d4852166.ttf",
+    "index.html": "/index.html",
+    "main.f1ec60de.css.map": "/static/css/main.f1ec60de.css.map",
+    "main.3b951785.js.map": "/static/js/main.3b951785.js.map",
+    "453.101b03bb.chunk.js.map": "/static/js/453.101b03bb.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f1ec60de.css",
+    "static/js/main.3b951785.js"
+  ]
+}
